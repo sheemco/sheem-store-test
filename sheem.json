@@ -1,0 +1,21 @@
+{
+  "id": "co.sheem.storetry",
+  "name": "Sheem store test",
+  "description": "A test of the addon store. It finds no songs.",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "addon.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [],
+  "settings": [
+    {
+      "key": "API_KEY",
+      "label": "Any made-up word",
+      "type": "secret",
+      "required": true
+    }
+  ],
+  "resources": []
+}
