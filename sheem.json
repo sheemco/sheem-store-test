@@ -2,7 +2,7 @@
   "id": "co.sheem.storetry",
   "name": "Sheem store test",
   "description": "A test of the addon store. It finds no songs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "licence": "MIT",
   "entry": "addon.js",
   "does": [
